@@ -2,11 +2,11 @@
 
 ## Скачать
 
-**[Скачать полный комплект OKO 1.8.14 preview с Vosk](https://github.com/resokol/OKO/releases/download/v1.8.14-preview/OKO-1.8.14-Vosk-offline.zip)** · [Страница выпуска](https://github.com/resokol/OKO/releases/tag/v1.8.14-preview)
+**[Скачать полный комплект OKO 1.8.15 preview с Vosk](https://github.com/resokol/OKO/releases/download/v1.8.15-preview/OKO-1.8.15-Vosk-offline.zip)** · [Страница выпуска](https://github.com/resokol/OKO/releases/tag/v1.8.15-preview)
 
 Автономная программа для Windows 10/11 x64. Дополнительно устанавливать .NET или Node.js не требуется. Панель управления открывается в браузере на том же компьютере.
 
-В 1.8.14 в разделе «Голос → Пользовательские фразы» появился локальный редактор выражений дилера с назначением игровых действий и обычной речи. Обновление доступно в «Система → Обновление OKO».
+В 1.8.15 Vosk распознаёт звук во время речи, а пауза окончания фразы уменьшена до 400 мс и настраивается. Обновление доступно в «Система → Обновление OKO».
 
 ## Подключение через API PokerVision
 
